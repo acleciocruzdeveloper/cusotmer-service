@@ -1,33 +1,76 @@
-HELP.md
+# Maven
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
+# Eclipse
 .project
-.settings
-.springBeans
-.sts4-cache
+.classpath
+.settings/
+*.launch
 
-### IntelliJ IDEA ###
-.idea
-*.iws
+# IntelliJ IDEA
+.idea/
 *.iml
 *.ipr
+*.iws
+out/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
+# VS Code
 .vscode/
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Arquivos de Log
+*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swn
+*.orig
+
+# Arquivos de compilação
+*.class
+
+# Arquivos gerados por testes
+surefire-reports/
+failsafe-reports/
+
+# Configuração de ambiente (não versionar)
+.env
+*.env
+
+# Arquivos de cache
+.cache/
+.mvn/wrapper/maven-wrapper.jar
+
+# Wrapper do Maven (mantém o script mas ignora binários)
+!mvnw
+!mvnw.cmd
+.mvn/wrapper/maven-wrapper.jar
+
+# IDEs genéricas
+*.idea/
+*.classpath
+*.project
+*.settings/
+*.factorypath
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
